@@ -1,0 +1,3 @@
+"source_record","field","old_value","new_value","reason"
+"4","title","  Birch Tray ","Birch Tray","Trim outer whitespace"
+"5","price","14.5","14.50","Format decimal price to two places"
