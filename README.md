@@ -10,7 +10,7 @@ Send one supplier CSV and get a Shopify CSV of draft products, a log of approved
 
 **Pilot · $150.** One supplier CSV of up to 100 simple new product rows, one sellable item per row, one currency, and one revision. Delivery is due within two business days after both payment is received and the agency approves the column mapping. The agency previews and imports the file in Shopify.
 
-**Request a ten-row sample.** [Email me](mailto:nolanphette@gmail.com?subject=Ten-row%20Shopify%20catalog%20sample) at **nolanphette@gmail.com**. Arrange a private handoff before sending a customer spreadsheet. Keep customer files out of GitHub.
+**Request a free ten-row sample.** [Email n.catalogcleanup@gmail.com](mailto:n.catalogcleanup@gmail.com?subject=Ten-row%20catalog%20sample) to request a Shopify draft-product CSV, a change log, and explanations for any held rows. Please email first without attachments so we can agree on a private way to share ten product-only rows. Keep customer files out of GitHub.
 
 ## Inspect the delivery
 
