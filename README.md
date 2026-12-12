@@ -8,7 +8,7 @@ Send one supplier CSV and get a Shopify CSV of draft products, a log of approved
 | 1 · Café Cup | SKU `00127` | `00127` in the draft CSV | Both leading zeros survive, so the store can match the item to the supplier’s catalog. |
 | 21 · Sage Mat | USD price `1,250` | Held for a price decision | The separator could mean different amounts. The item stays out of the import until the agency confirms its price. |
 
-**Pilot · $150.** One supplier CSV of up to 100 simple new product rows, one sellable item per row, one currency, and one revision. Delivery is within two business days after the sample and column mapping are approved. The agency previews and imports the file in Shopify.
+**Pilot · $150.** One supplier CSV of up to 100 simple new product rows, one sellable item per row, one currency, and one revision. Delivery is due within two business days after both payment is received and the agency approves the column mapping. The agency previews and imports the file in Shopify.
 
 **Request a ten-row sample.** [Email me](mailto:nolanphette@gmail.com?subject=Ten-row%20Shopify%20catalog%20sample) at **nolanphette@gmail.com**. Arrange a private handoff before sending a customer spreadsheet. Keep customer files out of GitHub.
 
