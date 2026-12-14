@@ -1,0 +1,62 @@
+20 draft products for review
+Please check the names, prices, item codes and links before import.
+
+1. Café Cup — 10.00 USD
+   Item code 00127 · /products/cafe-cup
+
+2. Pencil Roll, Indigo — 11.00 USD
+   Item code ST-101 · /products/pencil-roll-indigo
+
+3. Tide Notebook — 12.00 USD
+   Item code ST-102 · /products/tide-notebook
+
+4. Birch Tray — 13.00 USD
+   Item code ST-103 · /products/birch-tray
+
+5. Copper Clip — 14.50 USD
+   Item code ST-104 · /products/copper-clip
+
+6. Reed Basket — 15.00 USD
+   Item code ST-105 · /products/reed-basket
+
+7. Oat Apron — 16.00 USD
+   Item code ST-106 · /products/oat-apron
+
+8. Elm Ruler — 17.00 USD
+   Item code ST-107 · /products/elm-ruler
+
+9. Dune Vase — 18.00 USD
+   Item code ST-108 · /products/dune-vase
+
+10. Fern Press — 19.00 USD
+   Item code ST-109 · /products/fern-press
+
+11. Jet Ink — 20.00 USD
+   Item code ST-110 · /products/jet-ink
+
+12. Glow Wick — 21.00 USD
+   Item code ST-111 · /products/glow-wick
+
+13. Clay Spoon — 22.00 USD
+   Item code ST-112 · /products/clay-spoon
+
+14. Bay Coaster — 23.00 USD
+   Item code ST-113 · /products/bay-coaster
+
+15. Reef Bowl — 24.00 USD
+   Item code ST-114 · /products/reef-bowl
+
+16. Moss Wrap — 25.00 USD
+   Item code ST-115 · /products/moss-wrap
+
+17. Lark Pin — 26.00 USD
+   Item code ST-116 · /products/lark-pin
+
+18. Moon Comb — 27.00 USD
+   Item code ST-117 · /products/moon-comb
+
+19. Dawn Dish — 28.00 USD
+   Item code ST-118 · /products/dawn-dish
+
+20. Twig Rest — 29.00 USD
+   Item code ST-119 · /products/twig-rest
