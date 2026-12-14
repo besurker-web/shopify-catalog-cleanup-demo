@@ -1,0 +1,26 @@
+Hi! Could you confirm the details below for 10 products?
+Please reply by number. You can skip anything you’re unsure about.
+
+Which item code should we use?
+1. Opal Stand — ____
+
+These products share item code ST-126. One can keep it. What code should each use?
+2. Linen Tape — ____
+3. Pine Hook — ____
+
+What should the selling price be in USD? Please use a number like 12.50.
+4. Sage Mat (listed as 1,250 USD) — ____
+5. Wren Bell (no price listed) — ____
+6. Stone Pot (listed as -4.00 USD) — ____
+7. Wax Cord (listed as 35.00 EUR) — ____
+
+What product name should shoppers see? Please use up to 255 characters.
+8. Item code ST-123 — ____
+
+These products share the link ending “oak-hook”. Each needs a different ending.
+What should come after /products/ in the web address?
+Use lowercase letters and numbers with single hyphens between words, like garden-pot. Keep it to 255 characters or fewer.
+9. Oak Hook — ____
+10. Dusk Lamp — ____
+
+Thanks!
