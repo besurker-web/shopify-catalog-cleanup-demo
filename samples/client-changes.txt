@@ -1,0 +1,7 @@
+2 changes to 2 products
+
+Birch Tray
+- Removed extra spaces around the product name. It now reads “Birch Tray”.
+
+Copper Clip
+- Formatted the price as 14.50 instead of 14.5.
