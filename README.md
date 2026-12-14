@@ -1,6 +1,6 @@
 # Shopify catalog cleanup for agencies
 
-Send one supplier CSV and get a Shopify CSV of draft products, a log of approved edits, and a report of rows that need a decision. This fictional catalog shows what a delivery looks like.
+Send one supplier CSV and get a Shopify CSV of draft products, a log of approved edits, and a worksheet for rows that need a decision. This fictional catalog shows what a delivery looks like.
 
 | Supplier record | Before | After | Why it matters to the store |
 | --- | --- | --- | --- |
@@ -21,6 +21,19 @@ All 30 fictional records are accounted for: **20 draft products and 10 held rows
 | [Supplier input](samples/supplier.csv) | The original 30 records, including the three above. |
 | [Draft products](samples/accepted-products.csv) | The 20 accepted products. Each has draft status and online store publication set to false. |
 | [Change log](samples/changes.csv) | The original and replacement text for each edit, plus the reason. |
-| [Rows for review](samples/exceptions.csv) | The source values and the decision required for each of the 10 held records. |
+| [Rows for review](samples/exceptions.csv) | Each question shows the current value and has a blank **Your answer** cell. |
+
+## What the client sees
+
+The agency can send [numbered questions](samples/client-questions.txt) so the client can reply without opening a spreadsheet. For example, two products share an item code.
+
+> These products share item code ST-126. One can keep it. What code should each use?
+>
+> 2. Linen Tape — \_\_\_\_
+> 3. Pine Hook — \_\_\_\_
+
+If the client replies with `3. ST-127`, the agency enters `ST-127` for Pine Hook in the worksheet. Linen Tape still needs confirmation. Match replies by product and question because the message groups related items and the worksheet follows supplier order.
+
+The client can also review the [two edits](samples/client-changes.txt) and [20 draft products](samples/client-products.txt) in plain text. Only [the draft product CSV](samples/accepted-products.csv) goes into Shopify.
 
 Automated checks reconciled this delivery against the fictional answer key. A preview in the target Shopify store is still outstanding.
