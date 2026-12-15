@@ -1,6 +1,6 @@
 # Shopify catalog cleanup for agencies
 
-Send one supplier CSV and get a Shopify CSV of draft products, a log of approved edits, and a worksheet for rows that need a decision. This fictional catalog shows what a delivery looks like.
+The pilot turns one supplier CSV into a Shopify CSV of draft products, a log of approved edits, and a worksheet for rows that need a decision. This fictional catalog shows what a delivery looks like.
 
 | Supplier record | Before | After | Why it matters to the store |
 | --- | --- | --- | --- |
@@ -8,9 +8,11 @@ Send one supplier CSV and get a Shopify CSV of draft products, a log of approved
 | 1 · Café Cup | SKU `00127` | `00127` in the draft CSV | Both leading zeros survive, so the store can match the item to the supplier’s catalog. |
 | 21 · Sage Mat | USD price `1,250` | Held for a price decision | The separator could mean different amounts. The item stays out of the import until the agency confirms its price. |
 
-**Pilot · $150.** One supplier CSV of up to 100 simple new product rows, one sellable item per row, one currency, and one revision. Delivery is due within two business days after both payment is received and the agency approves the column mapping. The agency previews and imports the file in Shopify.
+**Pilot · $150.** One supplier CSV of up to 100 simple new product rows, one sellable item per row, one currency, and one revision. Delivery is due within two business days after both payment is received and the agency approves the column mapping.
 
-**Request a free ten-row sample.** [Email n.catalogcleanup@gmail.com](mailto:n.catalogcleanup@gmail.com?subject=Ten-row%20catalog%20sample) to request a Shopify draft-product CSV, a change log, and explanations for any held rows. Please email first without attachments so we can agree on a private way to share ten product-only rows. Keep customer files out of GitHub.
+**Request a free ten-row sample.** Please email [n.catalogcleanup@gmail.com](mailto:n.catalogcleanup@gmail.com?subject=Ten-row%20catalog%20sample) without attachments or product details. Before you share ten product-only rows and headers, we’ll agree on a transfer method limited to named recipients. I’ll identify who will handle the files, list the providers involved (including OpenAI if hosted Codex is used), and agree with you on when I’ll delete my copies.
+
+I’ll use your data only for your job and keep your files and all generated outputs out of GitHub. I’ll return a draft CSV, a change log and a worksheet for held rows through the agreed channel. I work from the CSV. Your agency checks existing products, previews the file and imports only `accepted-products.csv`. I don’t need a Shopify login, collaborator invite or API key.
 
 ## Inspect the delivery
 
